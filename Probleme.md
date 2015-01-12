@@ -1,0 +1,2 @@
+- Die Höhe von Elementen lässt sich nicht als "Variable" angeben, da sie von der Intrinsic-Height abhängig ist
+- Höhe verhält sich komisch (siehe Modal), Bug?
