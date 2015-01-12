@@ -1,2 +1,3 @@
 - Die Höhe von Elementen lässt sich nicht als "Variable" angeben, da sie von der Intrinsic-Height abhängig ist
 - Höhe verhält sich komisch (siehe Modal), Bug?
+- Sobald Objekte voneinander abhängig sind (z.B. eine Reihe von Buttons, die nebeneinander positioniert werden sollen), muss jedes Element genau identifiziert werden können (z.B. mit ids). Dynamische Inhalte sind so nicht zu beschreiben.
