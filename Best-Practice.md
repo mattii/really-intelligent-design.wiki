@@ -4,6 +4,4 @@
 - Wann verwendet man Position (`left` / `right` / `top` / `height`), wann besser Dimension (`height` / `width`) 
     + Bei Zentrierung von Objekten besser `width` in Kombination mit `center-x` bzw. height mit `center-y`
     + Sonst `left` / `right` / `top` / `height`
-Angaben left/right und width bzw. top/bottom und height wenn möglich nicht mischen
-- width und height sind den Positionsangaben vorzuziehen (da weniger Angaben)
-- Margin komplett vermeiden, da Margins Auswirkungen auf die Position haben
+- Sobald mit Constraints positioniert wird, soll man Margin komplett vermeiden, da Margins Auswirkungen auf die Position haben
